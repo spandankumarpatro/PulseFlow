@@ -1,0 +1,39 @@
+.system-health-card {
+    background: white;
+
+    padding: 24px;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 10px 25px rgba(
+            0,
+            0,
+            0,
+            0.08
+        );
+}
+
+.system-health-card h2 {
+    margin-bottom: 20px;
+}
+
+.health-item {
+    display: flex;
+
+    justify-content: space-between;
+
+    padding: 12px 0;
+
+    border-bottom:
+        1px solid #e5e7eb;
+}
+
+.health-item:last-child {
+    border-bottom: none;
+}
+
+.healthy {
+    color: #16a34a;
+    font-weight: 600;
+}
